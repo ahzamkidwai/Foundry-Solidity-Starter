@@ -1,2 +1,74 @@
-cache/
+# -------------------------
+# Node.js
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# dotenv environment variables
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Foundry
+# -------------------------
 out/
+cache/
+broadcast/
+logs/
+forge-artifacts/
+*.a.sol.json
+
+# Foundry FFI temp files
+ffi_out.txt
+ffi-temp-*
+
+# Coverage reports
+coverage/
+lcov.info
+
+# -------------------------
+# Hardhat (optional)
+# -------------------------
+artifacts/
+cache/
+typechain/
+typechain-types/
+coverage.json
+coverage-final.json
+
+# Hardhat console logs
+*.tsbuildinfo
+
+# -------------------------
+# Editor / OS files
+# -------------------------
+
+# VSCode
+.vscode/
+.history/
+
+# JetBrains
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux / general
+*.swp
+*.swo
+
+# -------------------------
+# Python (if any scripts)
+# -------------------------
+__pycache__/
+*.pyc
