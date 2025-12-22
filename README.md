@@ -1,39 +1,56 @@
-# <h1 align="center"> Forge Template </h1>
+# Solidity Hands-On Projects
 
-**Template repository for getting started quickly with Foundry projects**
+**A repository to practice and gain command over Solidity and Ethereum development using Foundry.**
 
 ![Github Actions](https://github.com/foundry-rs/forge-template/workflows/CI/badge.svg)
 
+## Project Overview
+
+This repository is designed for hands-on learning of Solidity and Ethereum smart contract development. It contains:
+
+- Solidity contracts in the [`src`](./src) folder.
+- Test cases for your contracts in the [`test`](./test) folder, written using [Forge](https://getfoundry.sh) and [forge-std](https://github.com/foundry-rs/forge-std).
+
+The goal is to build, test, and experiment with Ethereum smart contracts while learning Foundry’s tooling.
+
 ## Getting Started
 
-Click "Use this template" on [GitHub](https://github.com/foundry-rs/forge-template) to create a new repository with this repo as the initial state.
+### 1. Clone the repository
 
-Or, if your repo already exists, run:
+```sh
+git clone https://github.com/ahzamkidwai/Foundry-Solidity-Starter.git
+```
+
+### 2. Install Foundry
+
+Follow the instructions in the Foundry Book
+ to install Foundry.
+
+### 3. Initialize and Build
+
 ```sh
 forge init
 forge build
+```
+
+### 4. Run Tests
+
+All test contracts are under the test folder.
+
+```sh
 forge test
 ```
 
-## Writing your first test
-
-All you need is to `import forge-std/Test.sol` and then inherit it from your test contract. Forge-std's Test contract comes with a pre-instatiated [cheatcodes environment](https://book.getfoundry.sh/cheatcodes/), the `vm`. It also has support for [ds-test](https://book.getfoundry.sh/reference/ds-test.html)-style logs and assertions. Finally, it supports Hardhat's [console.log](https://github.com/brockelmore/forge-std/blob/master/src/console.sol). The logging functionalities require `-vvvv`.
-
-```solidity
-pragma solidity 0.8.10;
-
-import "forge-std/Test.sol";
-
-contract ContractTest is Test {
-    function testExample() public {
-        vm.roll(100);
-        console.log(1);
-        emit log("hi");
-        assertTrue(true);
-    }
-}
+For verbose logging (console.log & cheatcodes):
+```sh
+forge test -vvvv
 ```
 
-## Development
-
-This project uses [Foundry](https://getfoundry.sh). See the [book](https://book.getfoundry.sh/getting-started/installation.html) for instructions on how to install and use Foundry.
+### 5. Project Structure
+```sh
+├── src/          # Solidity contracts
+├── test/         # Test contracts
+├── lib/          # Optional: dependencies
+├── foundry.toml  # Foundry configuration
+└── README.md     # Project overview
+```
